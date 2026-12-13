@@ -1,0 +1,14 @@
+makani
+Source: Taza (https://taza.ae), makani
+
+Code and test vectors: MIT licence (see LICENSE), copyright Taza.
+Pictures in img/ and .github/: CC BY 4.0, Taza. The map in img/grid.svg draws land and emirate
+borders from Natural Earth (public domain) and the reclaimed islands from Dubai Municipality
+open data.
+
+Makani is the addressing system of Dubai Municipality. This library is independent: it follows
+the public MGRS grid maths and ships no Makani register. When you show Makani numbers, name
+Dubai Municipality, as its Makani open-data terms ask:
+https://www.dm.gov.ae/open-data/open-data-for-makani/
+
+Apps, websites and AI products that use this library: please link to https://taza.ae

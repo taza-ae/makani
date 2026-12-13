@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Makani number to coordinates, offline · makani by Taza</title>
+<meta name="description" content="Type a Dubai Makani number and see where it is: the converter runs in your browser, no API. Open-source JavaScript and Python library by Taza.">
+<link rel="canonical" href="https://taza-ae.github.io/makani/">
+<meta property="og:title" content="Makani number to coordinates, offline">
+<meta property="og:description" content="Type a Dubai Makani number and see where it is. Open-source JavaScript and Python library by Taza.">
+<meta property="og:image" content="https://raw.githubusercontent.com/taza-ae/makani/main/.github/social-preview.png">
+<style>
+:root{--ink:#0f2a3d;--mint:#7fd6c2;--sea:#0b3557;--pale:#cfe8ee;--muted:#8fb3c4;--orange:#ff6a3d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;color:#fff;min-height:100vh;
+ background:linear-gradient(180deg,#102a52,#094a68) fixed;line-height:1.45}
+a{color:var(--mint)}
+.wrap{max-width:920px;margin:0 auto;padding:28px 20px 40px}
+header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.brand{font-weight:800;font-size:26px;letter-spacing:-.01em;color:#fff;text-decoration:none}
+.brand span{color:var(--orange)}
+.kick{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--mint)}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:18px 0 6px}
+.ar{font-family:"Geeza Pro","Noto Naskh Arabic",sans-serif;color:var(--mint);font-size:26px;font-weight:700}
+.lead{color:var(--pale);font-size:17px;max-width:640px;margin-top:6px}
+.tabs{display:flex;gap:8px;margin:24px 0 10px}
+.tabs button{font:inherit;font-weight:700;font-size:14px;border-radius:20px;padding:7px 14px;cursor:pointer;
+ border:1.5px solid rgba(207,232,238,.35);background:transparent;color:var(--pale)}
+.tabs button[aria-selected=true]{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.box{display:flex;gap:10px}
+input{font:700 22px ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:var(--ink);background:#fff;border:0;border-radius:10px;
+ padding:12px 16px;flex:1 1 auto;min-width:0;max-width:360px;outline:3px solid transparent}
+input:focus{outline-color:var(--mint)}
+.go{font:inherit;font-weight:700;border:0;border-radius:10px;padding:0 20px;background:var(--orange);color:#fff;cursor:pointer;font-size:16px}
+.hint{color:var(--muted);font-size:13px;margin-top:8px}
+.hint button{font:inherit;color:var(--mint);background:none;border:0;cursor:pointer;text-decoration:underline;padding:0 2px}
+.out{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:16px;margin-top:18px}
+@media (max-width:760px){.out{grid-template-columns:minmax(0,1fr)}}
+.map{position:relative;align-self:start;border-radius:12px;overflow:hidden;border:1px solid rgba(127,214,194,.35);background:var(--sea)}
+.map img{display:block;width:100%;height:auto}
+.pin{position:absolute;width:26px;height:34px;margin:-34px 0 0 -13px;transition:transform .35s cubic-bezier(.3,0,.2,1),opacity .2s;opacity:0}
+.pin.on{opacity:1}
+.card{background:#fff;color:var(--ink);border-radius:12px;padding:16px 16px 14px;font-size:14px}
+.card .big{font:700 19px ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+.card .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#11806f}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:10px 0}
+.card dt{color:#4a6577}
+.card .err{color:#b3261e;font-weight:700}
+.card .warn{background:#fff3e0;border-radius:8px;padding:8px 10px;margin:8px 0;color:#7a4300}
+.links{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.links a{color:#0f5f8a;font-weight:700;text-decoration:none}
+.links a.taza{color:#fff;background:var(--ink);border-radius:8px;padding:9px 12px;text-align:center}
+section{margin-top:34px;color:var(--pale);font-size:15px;max-width:720px}
+section h2{color:#fff;font-size:20px;margin-bottom:8px}
+section p+p{margin-top:8px}
+pre{background:rgba(0,0,0,.25);border-radius:10px;padding:12px 14px;overflow:auto;font:13px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#e4f2f5;margin-top:8px}
+footer{margin-top:40px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="https://taza.ae/">taza<span>.ae</span></a>
+  <span class="kick">OPEN SOURCE · npm + PyPI · MIT</span>
+</header>
+
+<h1>Makani number ⇄ coordinates</h1>
+<div class="ar" lang="ar" dir="rtl" style="text-align:left">مكاني</div>
+<p class="lead">Type the 10-digit number from a Dubai building's blue Makani plate and see where it is. Everything runs in
+your browser with the open-source <a href="https://github.com/taza-ae/makani">makani</a> library: no API, nothing sent anywhere.</p>
+
+<div class="tabs" role="tablist">
+  <button role="tab" aria-selected="true" data-mode="num">Number → place</button>
+  <button role="tab" aria-selected="false" data-mode="ll">Place → number</button>
+</div>
+<form class="box" id="f" autocomplete="off">
+  <input id="q" inputmode="numeric" spellcheck="false" aria-label="Makani number" value="30032 95320">
+  <button class="go" type="submit">Find</button>
+</form>
+<div class="hint" id="hint">Try <button data-ex="30032 95320">30032 95320</button>
+  <button data-ex="26036 71492">26036 71492</button> <button data-ex="11054 43089">11054 43089</button> (Hatta)</div>
+
+<div class="out">
+  <div class="map" id="map"><img src="map.svg" alt="Map of Dubai with the 100 km MGRS squares of grid zone 40R">
+    <svg class="pin" id="pin" viewBox="0 0 26 34"><path d="M13,33 c-3,-9 -11,-13 -11,-21 a11,11 0 1 1 22,0 c0,8 -8,12 -11,21z" fill="#ff6a3d" stroke="#fff" stroke-width="2"/><circle cx="13" cy="12" r="4" fill="#fff"/></svg>
+    <svg class="pin" id="pin2" viewBox="0 0 26 34"><path d="M13,33 c-3,-9 -11,-13 -11,-21 a11,11 0 1 1 22,0 c0,8 -8,12 -11,21z" fill="#f2b134" stroke="#fff" stroke-width="2"/><circle cx="13" cy="12" r="4" fill="#fff"/></svg>
+  </div>
+  <div class="card" id="card">Loading…</div>
+</div>
+
+<section>
+  <h2>How it works</h2>
+  <p>A Makani number is a grid reference. The first five digits are metres east and the last five metres north inside a
+  100 km square of the military grid (MGRS), zone 40R. The square's letters are left out, so
+  <b>30032 95320</b> is <b>40R CN 30032 95320</b>. The library tries every square around Dubai and keeps the one that
+  falls in Dubai. Hatta's numbers also fit the inland desert exactly 100 km west, so for those it shows both.</p>
+  <p>A point's grid code is not always a registered Makani number: Dubai Municipality registers one number per building
+  entrance. For the registered entrances, use the official <a href="https://www.makani.ae/">makani.ae</a>.</p>
+  <h2 style="margin-top:22px">Use it in your code</h2>
+<pre>npm install makani          pip install makani
+
+import { decode } from "makani";            import makani
+decode("30032 95320").lat  // 25.2646384    makani.decode("30032 95320")["lat"]</pre>
+  <p style="margin-top:10px">Docs, tests and the accuracy notes: <a href="https://github.com/taza-ae/makani">github.com/taza-ae/makani</a>.</p>
+</section>
+
+<footer>
+  Source: Taza (<a href="https://taza.ae">https://taza.ae</a>), makani · MIT licence.
+  Makani is Dubai Municipality's addressing system; this page is independent of it.
+  Map: Natural Earth; islands: Dubai Municipality open data.
+  <br><a href="https://taza.ae/">taza.ae</a> is a free map of Dubai homes with registered prices, rents and yields for each building.
+</footer>
+</div>
+
+<script type="module">
+const CDN = "https://cdn.jsdelivr.net/gh/taza-ae/makani@v1.0.0/js/src/index.js";
+const local = !/github\.io$/.test(location.hostname);
+const m = await import(local ? "../js/src/index.js" : CDN);
+
+// map frame of map.svg: viewBox 40 96 800 400, UTM metres -> px
+const F = { x0: 40, y0: 96, w: 800, h: 400, ox: 125.7143, oy: 96, s: 0.00357143, E0: 262000, N1: 2821000 };
+const $ = (id) => document.getElementById(id);
+let mode = "num";
+
+function place(pinEl, e, n) {
+  const x = F.ox + (e - F.E0) * F.s, y = F.oy + (F.N1 - n) * F.s;
+  pinEl.style.left = ((x - F.x0) / F.w * 100) + "%";
+  pinEl.style.top = ((y - F.y0) / F.h * 100) + "%";
+  pinEl.classList.remove("on"); pinEl.style.transform = "translateY(-40px)";
+  void pinEl.offsetWidth;
+  setTimeout(() => { pinEl.classList.add("on"); pinEl.style.transform = "none"; }, 30);
+}
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function show(d, number) {
+  const both = d.ambiguous ? d.candidates : [d];
+  place($("pin"), both[0].easting, both[0].northing);
+  if (both[1]) place($("pin2"), both[1].easting, both[1].northing); else $("pin2").classList.remove("on");
+  const rows = (c) => `<dl><dt>Latitude</dt><dd class="mono">${c.lat.toFixed(6)}</dd><dt>Longitude</dt><dd class="mono">${c.lon.toFixed(6)}</dd>
+    <dt>MGRS</dt><dd class="mono">${c.mgrs}</dd><dt>Where</dt><dd>${c.region === "hatta" ? "Hatta" : "Dubai mainland"}</dd></dl>`;
+  let html = `<div class="big">${number}</div>`;
+  if (d.ambiguous) html += `<div class="warn"><b>Two places share these digits.</b> Hatta and the inland desert are exactly 100 km apart. If the plate is in Hatta, it is the second one.</div>`;
+  html += both.map(rows).join("");
+  html += `<div class="links"><a class="taza" href="${m.tazaUrl(d.lat, d.lon)}">Home prices around it on taza.ae →</a>
+    <a href="${m.makaniUrl(number)}">Open ${number} on makani.ae</a>
+    <a href="https://www.google.com/maps?q=${d.lat},${d.lon}">Open in Google Maps</a></div>`;
+  $("card").innerHTML = html;
+}
+
+function run() {
+  const q = $("q").value;
+  try {
+    if (mode === "num") {
+      const number = m.formatMakani(q);
+      show(m.decode(number), number);
+    } else {
+      const p = q.split(/[\s,;]+/).filter(Boolean).map(Number);
+      if (p.length !== 2 || p.some((v) => !isFinite(v))) throw new m.MakaniError("type latitude, longitude, e.g. 25.2646, 55.3122");
+      const number = m.encode(p[0], p[1]);
+      const d = m.decode(number);
+      const pick = d.candidates.reduce((a, b) => (Math.abs(a.lat - p[0]) + Math.abs(a.lon - p[1]) <= Math.abs(b.lat - p[0]) + Math.abs(b.lon - p[1]) ? a : b));
+      show({ ...pick, ambiguous: false, candidates: [pick] }, number);
+      $("card").insertAdjacentHTML("afterbegin", `<div style="color:#4a6577;font-size:13px">Grid code of this point (a plate exists only at registered entrances)</div>`);
+    }
+    history.replaceState(null, "", "#" + encodeURIComponent(q.trim()));
+  } catch (e) {
+    $("pin").classList.remove("on"); $("pin2").classList.remove("on");
+    $("card").innerHTML = `<div class="err">${esc(e.message)}</div><p style="margin-top:6px">A Makani number has 10 digits, like 30032 95320.</p>`;
+  }
+}
+
+function setMode(next, value) {
+  mode = next;
+  document.querySelectorAll(".tabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.mode === mode)));
+  $("q").setAttribute("aria-label", mode === "num" ? "Makani number" : "Latitude, longitude");
+  $("q").inputMode = mode === "num" ? "numeric" : "decimal";
+  $("q").value = value ?? (mode === "num" ? "30032 95320" : "25.264637, 55.312168");
+  $("hint").style.visibility = mode === "num" ? "visible" : "hidden";
+  run();
+}
+
+document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => setMode(b.dataset.mode)));
+document.querySelectorAll("[data-ex]").forEach((b) => b.addEventListener("click", () => { $("q").value = b.dataset.ex; run(); }));
+$("f").addEventListener("submit", (ev) => { ev.preventDefault(); run(); });
+const h = decodeURIComponent(location.hash.slice(1));
+if (h) setMode(/[.,]/.test(h) && !/^\d{5}[.,]?\d{5}$/.test(h.replace(/\s/g, "")) ? "ll" : "num", h); else run();
+</script>
+</body>
+</html>

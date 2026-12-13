@@ -1,0 +1,56 @@
+{
+  "name": "makani",
+  "version": "1.0.0",
+  "description": "Offline Dubai Makani number to coordinates (and back), plus UAE address helpers. No API, no key, no dependencies.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./address": {
+      "types": "./src/address.d.ts",
+      "default": "./src/address.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/vectors.test.js"
+  },
+  "keywords": [
+    "makani",
+    "dubai",
+    "uae",
+    "address",
+    "geocoding",
+    "mgrs",
+    "utm",
+    "coordinates",
+    "emirates",
+    "po-box",
+    "postcode",
+    "arabic"
+  ],
+  "author": "Taza <info@taza.ae> (https://taza.ae)",
+  "license": "MIT",
+  "homepage": "https://github.com/taza-ae/makani#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taza-ae/makani.git",
+    "directory": "js"
+  },
+  "bugs": {
+    "url": "https://github.com/taza-ae/makani/issues"
+  }
+}
