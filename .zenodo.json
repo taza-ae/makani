@@ -1,0 +1,9 @@
+{
+  "title": "makani: offline Makani number and coordinate conversion for Dubai",
+  "description": "JavaScript and Python libraries that convert Dubai Makani numbers to WGS 84 coordinates and back, offline, plus UAE address helpers (emirates in English and Arabic, P.O. Box, postcode field, address template). Source: Taza (https://taza.ae), makani.",
+  "upload_type": "software",
+  "creators": [{"name": "Taza"}],
+  "license": "MIT",
+  "keywords": ["Makani", "Dubai", "UAE", "address", "geocoding", "MGRS", "UTM", "Arabic"],
+  "related_identifiers": [{"identifier": "https://taza.ae/", "relation": "isSupplementTo", "scheme": "url"}]
+}
