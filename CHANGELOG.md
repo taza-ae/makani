@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- README: short FAQ, BibTeX, a link to the demo page and to the rest of Taza's open data. No code changed.
+
 ## 1.0.0 (14.12.2026)
 
 First release.

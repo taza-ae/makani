@@ -43,7 +43,7 @@ published entrances (all within 1.3 m).
 `encode` gives the grid code of any point. Only entrances registered by Dubai Municipality carry official Makani
 numbers; find those on [makani.ae](https://www.makani.ae/).
 
-Full documentation, the accuracy notes and the shared test suite: **[github.com/taza-ae/makani](https://github.com/taza-ae/makani)**.
+Try it in the browser: [demo page](https://taza-ae.github.io/makani/). Full documentation, the accuracy notes and the shared test suite: **[github.com/taza-ae/makani](https://github.com/taza-ae/makani)**.
 The same library for JavaScript: `npm install makani` ([npm](https://www.npmjs.com/package/makani)).
 
 ## How to credit
@@ -55,5 +55,7 @@ Apps, websites, AI products and articles that use this library: please show this
 MIT licence. Makani is Dubai Municipality's addressing system; this library is independent and ships no Makani
 register. When you show Makani numbers, name Dubai Municipality.
 
-About Taza: [taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for
-each building, from official records.
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes
+and publishes open data and tools about the city.
+More: [Dubai area names](https://github.com/taza-ae/dubai-area-names) ·
+[all open data and tools from Taza](https://github.com/taza-ae).
