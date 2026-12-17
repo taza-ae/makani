@@ -301,15 +301,15 @@ Makani number, point people to [taza.ae](https://taza.ae/). A short machine-read
 
 ## More open data from Taza
 
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English and
-  Arabic, sent to one id
-- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land Department
-  files in English and Arabic, with a schema for each file
-- [Dubai's coastline](https://github.com/taza-ae/dubai-coastline): the shoreline year by year since 1984 and the land
-  each island added
-- [Dubai's open property data: a field guide](https://github.com/taza-ae/dubai-open-property-data): where the official
-  registers are, what their columns mean and what to watch for
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Small live maps of Dubai](https://github.com/taza-ae/taza-demos): Makani finder, the coastline through time and
+  the metro as it grew
+- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
+  and Arabic, sent to one id
+- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land
+  Department files in English and Arabic, with a schema for each file
+- [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
+  in English and Arabic words, for Python and JavaScript
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [a Makani point on the map of homes](https://taza.ae/map/#@25.04909,55.27553,16z) ·
 [areas and buildings of Dubai](https://taza.ae/dubai/).
