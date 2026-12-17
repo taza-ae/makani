@@ -17,6 +17,7 @@ version: "1.0.1"
 date-released: "2026-12-17"
 url: "https://github.com/taza-ae/makani"
 repository-code: "https://github.com/taza-ae/makani"
+doi: "10.5281/zenodo.25319464"
 license: MIT
 keywords:
   - Makani

@@ -4,6 +4,8 @@
 
 # makani: Dubai Makani numbers ⇄ coordinates, offline
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319464.svg)](https://doi.org/10.5281/zenodo.25319464)
+
 Turn a Dubai Makani number into a point on the map, and a point back into its number, in JavaScript or Python.
 No API, no key, no network, no dependencies. Comes with small UAE address helpers: the seven emirates in English and
 Arabic, P.O. Box checks, what to do with the postcode field, and an address template.
@@ -13,7 +15,7 @@ about the city.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [JavaScript](js/) · [Python](python/) · [Try it](https://taza-ae.github.io/makani/) · [How it works](#what-a-makani-number-is) · [Address helpers](#uae-address-helpers) · [How to credit](#how-to-credit)
 
-**Also on:** [npm](https://www.npmjs.com/package/makani) · [PyPI](https://pypi.org/project/makani/) · [live demo](https://taza-ae.github.io/makani/)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319464) · [npm](https://www.npmjs.com/package/makani) · [PyPI](https://pypi.org/project/makani/) · [live demo](https://taza-ae.github.io/makani/)
 
 ```js
 import { decode, encode } from "makani";
@@ -265,7 +267,7 @@ Municipality, as its [Makani open-data terms](https://www.dm.gov.ae/open-data/op
 
 ## How to cite
 
-> Taza, "makani: offline Makani number and coordinate conversion for Dubai", https://github.com/taza-ae/makani.
+> Taza, "makani: offline Makani number and coordinate conversion for Dubai", https://github.com/taza-ae/makani, https://doi.org/10.5281/zenodo.25319464.
 
 The citation is also in [`CITATION.cff`](CITATION.cff): GitHub's **Cite this repository** button gives it in APA
 and BibTeX.
@@ -277,6 +279,7 @@ and BibTeX.
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/makani}},
+  doi          = {10.5281/zenodo.25319464},
   note         = {Source: Taza (https://taza.ae), makani}
 }
 ```
