@@ -1,13 +1,13 @@
 {
   "title": "makani: offline Makani number and coordinate conversion for Dubai",
-  "description": "<p>JavaScript and Python libraries that convert Dubai Makani numbers to WGS 84 coordinates and back, offline, plus UAE address helpers (emirates in English and Arabic, P.O. Box, postcode field, address template). Source: Taza (https://taza.ae), makani.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
+  "description": "<p>JavaScript and Python libraries that convert Dubai Makani numbers to WGS 84 coordinates and back, offline, plus UAE address helpers (emirates in English and Arabic, P.O. Box, postcode field, address template). Credit: Source: <a href=\"https://taza.ae/\">Taza</a>, makani.</p><p><a href=\"https://taza.ae/\">Taza</a> is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.</p>",
   "upload_type": "software",
   "creators": [
     {
       "name": "Taza"
     }
   ],
-  "license": "MIT",
+  "license": "mit",
   "keywords": [
     "Makani",
     "Dubai",
@@ -20,11 +20,6 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://taza.ae/",
-      "relation": "isSupplementTo",
-      "scheme": "url"
-    },
-    {
       "identifier": "https://www.npmjs.com/package/makani",
       "relation": "isVariantFormOf",
       "resource_type": "software"
@@ -35,9 +30,21 @@
       "resource_type": "software"
     },
     {
+      "identifier": "https://huggingface.co/spaces/taza-ae/makani-finder",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://taza.ae/open-data/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
       "identifier": "https://github.com/taza-ae",
       "relation": "isPartOf",
       "resource_type": "other"
     }
-  ]
+  ],
+  "access_right": "open",
+  "language": "eng"
 }

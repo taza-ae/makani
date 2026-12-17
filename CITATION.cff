@@ -13,8 +13,8 @@ authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.0"
-date-released: "2026-12-14"
+version: "1.0.1"
+date-released: "2026-12-17"
 url: "https://github.com/taza-ae/makani"
 repository-code: "https://github.com/taza-ae/makani"
 license: MIT

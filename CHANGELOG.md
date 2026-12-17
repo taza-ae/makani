@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.0.1 (17.12.2026)
 
+- First release archived on Zenodo, with a DOI. The code and the npm and PyPI packages stay at 1.0.0.
 - README: short FAQ, BibTeX, a link to the demo page and to the rest of Taza's open data. No code changed.
 - The animated map starts with the first example on screen.
 
