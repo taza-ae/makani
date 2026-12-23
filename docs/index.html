@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Makani number to coordinates, offline · makani by Taza</title>
 <meta name="description" content="Type a Dubai Makani number and see where it is: the converter runs in your browser, no API. Open-source JavaScript and Python library by Taza.">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://taza-ae.github.io/makani/">
 <meta property="og:title" content="Makani number to coordinates, offline">
 <meta property="og:description" content="Type a Dubai Makani number and see where it is. Open-source JavaScript and Python library by Taza.">
@@ -55,6 +56,14 @@ section h2{color:#fff;font-size:20px;margin-bottom:8px}
 section p+p{margin-top:8px}
 pre{background:rgba(0,0,0,.25);border-radius:10px;padding:12px 14px;overflow:auto;font:13px/1.5 ui-monospace,"SF Mono",Menlo,Consolas,monospace;color:#e4f2f5;margin-top:8px}
 footer{margin-top:40px;color:var(--muted);font-size:13px}
+
+.map-note{margin:24px 0 18px;border-inline-start:4px solid #36ae99;border-radius:10px;background:rgba(74,173,154,.10);padding:16px 20px;line-height:1.55;font-size:16px;text-align:start;overflow-wrap:anywhere}
+.map-note h2{color:inherit;font-size:1.13em;line-height:1.3;letter-spacing:-.02em;margin:0 0 7px}
+.map-note p{margin:0;color:inherit;font-size:inherit}
+.map-note a{color:inherit;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.map-note a:hover{text-decoration-thickness:2px}
+html[lang=ar] .map-note [lang=en],html:not([lang=ar]) .map-note [lang=ar]{display:none}
+@media print{.map-note{display:none}}
 </style>
 </head>
 <body>
@@ -104,11 +113,15 @@ decode("30032 95320").lat  // 25.2646384    makani.decode("30032 95320")["lat"]<
   <p style="margin-top:10px">Docs, tests and the accuracy notes: <a href="https://github.com/taza-ae/makani">github.com/taza-ae/makani</a>.</p>
 </section>
 
+<aside class="map-note">
+<h2>How I place a coastal address in time</h2>
+<p>A Makani number gives me a point. To check what surrounded that point in an earlier year, I compare <a href="https://taza.ae/open-data/dubai-coastline/">the 1984 and 2026 shorelines</a>. For a point on a reclaimed island, I can also download <a href="https://taza.ae/open-data/dubai-islands/">my island outlines</a> and plot the coordinates on top.</p>
+</aside>
 <footer>
   Source: Taza (<a href="https://taza.ae">https://taza.ae</a>), makani · MIT licence.
   Makani is Dubai Municipality's addressing system; this page is independent of it.
   Map: Natural Earth; islands: Dubai Municipality open data.
-  <br><a href="https://taza.ae/">taza.ae</a> is a free map of Dubai homes with registered prices, rents and yields for each building.
+  <br><a href="https://taza.ae/">taza.ae</a> is where I map Dubai homes and show registered prices, rents and yields by building.
 </footer>
 </div>
 
