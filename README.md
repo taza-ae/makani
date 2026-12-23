@@ -145,7 +145,9 @@ formatMakani("3003295320");     // "30032 95320"
 | `tazaUrl(n)` / `tazaUrl(lat, lon)` | `taza_url(n)` / `taza_url(lat, lon)` | Link to home sale and rent prices around the point on taza.ae |
 | `toUtm`, `fromUtm` | `to_utm`, `from_utm` | WGS 84 ⇄ UTM zone 40N metres |
 
-Bad input raises `MakaniError` in both languages. Types are included (`index.d.ts`, `py.typed`).
+Bad input to these functions raises `MakaniError` in both languages. The [address helpers](#uae-address-helpers) raise
+`ValueError` in Python and `Error` in JavaScript, and `emirate()` returns nothing for a name it does not know. Types are
+included (`index.d.ts`, `py.typed`).
 
 ## How exact it is
 
