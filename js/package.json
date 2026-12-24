@@ -1,6 +1,6 @@
 {
   "name": "makani",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Offline Dubai Makani number to coordinates (and back), plus UAE address helpers. No API, no key, no dependencies.",
   "type": "module",
   "main": "./src/index.js",

@@ -66,12 +66,12 @@ pip install makani
 Without a registry, straight from this repository:
 
 ```sh
-pip install "git+https://github.com/taza-ae/makani@v1.0.0#subdirectory=python"
+pip install "git+https://github.com/taza-ae/makani@v1.0.2#subdirectory=python"
 ```
 
 ```js
 // in a browser or Deno, no install
-import * as makani from "https://cdn.jsdelivr.net/gh/taza-ae/makani@v1.0.0/js/src/index.js";
+import * as makani from "https://cdn.jsdelivr.net/gh/taza-ae/makani@v1.0.2/js/src/index.js";
 ```
 
 The JavaScript package is an ES module; `require("makani")` works on Node 20.19, 22.12 and later.

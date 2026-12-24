@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 (24.12.2026)
+
+- The npm and PyPI packages catch up with the repository: their pages link the demo, the full documentation, the
+  changelog and Taza's other open data. The conversion code is the same as in 1.0.0.
+- The documentation says which errors the address helpers raise.
+- A link check runs on every push.
+
 ## 1.0.1 (17.12.2026)
 
 - First release archived on Zenodo, with a DOI. The code and the npm and PyPI packages stay at 1.0.0.
