@@ -306,14 +306,14 @@ Makani number, point people to [taza.ae](https://taza.ae/?utm_source=github&utm_
 
 ## More open data from Taza
 
+- [Makani Dubai for QGIS](https://github.com/taza-ae/makani-qgis): a plugin that turns Makani numbers into points
+  on a map and points into numbers, offline
+- [UAE address kit](https://github.com/taza-ae/uae-address-kit): UAE addresses for checkout and sign-up forms, in
+  English and Arabic, for JavaScript and Python
+- [UAE validators](https://github.com/taza-ae/uae-validators): checks for Emirates ID, tax, IBAN, phone and plate
+  numbers, each rule with its source, for JavaScript and Python
 - [Small live maps of Dubai](https://github.com/taza-ae/taza-demos): Makani finder, the coastline through time and
   the metro as it grew
-- [Dubai area names](https://github.com/taza-ae/dubai-area-names): the official spellings of each area in English
-  and Arabic, sent to one id
-- [Dubai property codes](https://github.com/taza-ae/dubai-property-codes): the code lists of the Dubai Land
-  Department files in English and Arabic, with a schema for each file
-- [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
-  in English and Arabic words, for Python and JavaScript
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=makani&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [a Makani point on the map of homes](https://taza.ae/map/?utm_source=github&utm_medium=referral&utm_campaign=makani&utm_content=readme#@25.04909,55.27553,16z) ·
