@@ -30,7 +30,7 @@ Issues = "https://github.com/taza-ae/makani/issues"
 Demo = "https://taza-ae.github.io/makani/"
 Documentation = "https://github.com/taza-ae/makani#readme"
 Changelog = "https://github.com/taza-ae/makani/blob/main/CHANGELOG.md"
-"Taza, map of Dubai homes" = "https://taza.ae/"
+"Taza map of Dubai homes" = "https://taza.ae/"
 
 [tool.setuptools.packages.find]
 where = ["src"]
