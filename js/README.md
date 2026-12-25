@@ -58,7 +58,7 @@ Apps, websites, AI products and articles that use this library: please show this
 MIT licence. Makani is Dubai Municipality's addressing system; this library is independent and ships no Makani
 register. When you show Makani numbers, name Dubai Municipality.
 
-[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes
-and publishes open data and tools about the city.
+[Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat.
+Open data and tools from the people who know Dubai homes best.
 More: [Dubai area names](https://github.com/taza-ae/dubai-area-names) ·
 [all open data and tools from Taza](https://github.com/taza-ae).
