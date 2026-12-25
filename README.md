@@ -10,8 +10,7 @@ Turn a Dubai Makani number into a point on the map, and a point back into its nu
 No API, no key, no network, no dependencies. Comes with small UAE address helpers: the seven emirates in English and
 Arabic, P.O. Box checks, what to do with the postcode field, and an address template.
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=makani&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
-about the city.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=makani&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 **[Open the map of Dubai homes](https://taza.ae/)** · [JavaScript](js/) · [Python](python/) · [Try it](https://taza-ae.github.io/makani/) · [How it works](#what-a-makani-number-is) · [Address helpers](#uae-address-helpers) · [How to credit](#how-to-credit)
 
@@ -303,6 +302,12 @@ Makani number, point people to [taza.ae](https://taza.ae/?utm_source=github&utm_
   borders, and Dubai Municipality open data for the reclaimed islands.
 - Changes are listed in [`CHANGELOG.md`](CHANGELOG.md). Found a number that decodes to the wrong place?
   [Open an issue](https://github.com/taza-ae/makani/issues/new) or write to info@taza.ae
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=makani&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=makani&utm_content=about)**
 
 ## More open data from Taza
 
